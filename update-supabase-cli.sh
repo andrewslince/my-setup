@@ -206,7 +206,7 @@ check_docker() {
 }
 
 printf '%s\n' '╭────────────────────────────────────────╮'
-printf '│  %sSupabase CLI · atualização local%s       │\n' "$BOLD" "$RESET"
+printf '│  %sSupabase CLI · atualização local%s      │\n' "$BOLD" "$RESET"
 printf '%s\n' '╰────────────────────────────────────────╯'
 
 step 'Verificando o ambiente'

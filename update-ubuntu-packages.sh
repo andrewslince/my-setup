@@ -34,3 +34,8 @@ fi
 if [ -x "$HOME/.local/bin/claude" ]; then
   "$(dirname "$(readlink -f "$0")")/update-claude-code.sh" || true
 fi
+
+# update codex cli (standalone installer, outside apt/npm)
+if [ -x "$HOME/.local/bin/codex" ]; then
+  "$(dirname "$(readlink -f "$0")")/update-codex.sh" || true
+fi
