@@ -61,8 +61,9 @@ fail() {
 }
 
 usage() {
+  # Mostra o caminho usado na chamada (relativo ou absoluto).
+  printf 'Uso: %s [opção] [--dry-run]\n' "$0"
   cat <<'EOF'
-Uso: ./samsung-t22c310-theme.sh [opção] [--dry-run]
 
   (sem opção)  Instala/atualiza o serviço systemd --user e o arquivo de
                configuração (pode ser executado várias vezes).
